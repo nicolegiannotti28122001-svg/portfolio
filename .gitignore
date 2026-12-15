@@ -1,0 +1,6 @@
+.DS_Store
+# copia de trabajo para la vista previa en Claude
+web/
+# PDFs generados (la copia buena está en site/cv/)
+/*.pdf
+cv/*.html

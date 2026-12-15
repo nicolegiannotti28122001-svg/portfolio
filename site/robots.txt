@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nicolegiannotti.pages.dev/sitemap.xml
