@@ -6,16 +6,14 @@ D = {
  'contact': E('Valencia, España · +34 637 595 849 · n.i.c.o.l.e.g@outlook.es · linkedin.com/in/nicole-giannotti',
               'Valencia, Spain · +34 637 595 849 · n.i.c.o.l.e.g@outlook.es · linkedin.com/in/nicole-giannotti'),
  'profile_h': E('Perfil', 'Profile'),
- 'profile': E('Especialista junior en marketing de contenidos y marketing digital, con base en turismo y hospitality y formación en Data Science. Experiencia en creación de contenido para redes sociales, email marketing y CRM en Perú, EE. UU. y España. Certificada en Google Ads y Google Analytics 4. Me interesa el marketing de contenidos para marcas de turismo, viajes y estilo de vida. <b>Busco un puesto junior en Content / Social Media / CRM · Valencia, híbrido o remoto.</b>',
-              'Junior content and digital marketing specialist with a background in tourism and hospitality and training in Data Science. Experience creating social media content, email marketing and CRM in Peru, the US and Spain. Google Ads and Google Analytics 4 certified. Focused on content marketing for travel, tourism and lifestyle brands. <b>Looking for a junior role in Content / Social Media / CRM · Valencia, hybrid or remote.</b>'),
+ 'profile': E('Especialista junior en marketing de contenidos y marketing digital, con base en turismo y hospitality y formación en Data Science. Experiencia en creación de contenido para redes sociales, email marketing y CRM en Perú, EE. UU. y España. Certificada en Google Ads y Google Analytics 4. Me interesa el marketing de contenidos para marcas de turismo, viajes y estilo de vida. <b>Busco un puesto junior de Content, Social Media / Community Manager o CRM · Valencia, híbrido o remoto.</b>',
+              'Junior content and digital marketing specialist with a background in tourism and hospitality and training in Data Science. Experience creating social media content, email marketing and CRM in Peru, the US and Spain. Google Ads and Google Analytics 4 certified. Focused on content marketing for travel, tourism and lifestyle brands. <b>Looking for a junior role in Content, Social Media / Community Management or CRM · Valencia, hybrid or remote.</b>'),
  'exp_h': E('Experiencia', 'Experience'),
  'jobs': [
   ('2026', E('Asistente de Marketing (prácticas)', 'Marketing Assistant (internship)'), E('Clover (suscripción de bicis eléctricas), Valencia', 'Clover (e-bike subscription), Valencia'), [
-    E('Asistí a la Content Manager en la planificación y ejecución de campañas de marketing y acciones de crecimiento.', 'Assisted the Content Manager in planning and running marketing campaigns and growth initiatives.'),
-    E('Apoyé la creación de contenido para redes sociales, comunicación y marca.', 'Supported content creation for social media, communications and brand.'),
-    E('Apoyé la coordinación de eventos, activaciones y experiencias de marca.', 'Supported the coordination of events, activations and brand experiences.'),
-    E('Apoyé colaboraciones con partners y comunidades.', 'Supported collaborations with partners and communities.'),
-    E('Apoyé acciones de adquisición, engagement y comunidad.', 'Supported acquisition, engagement and community initiatives.')]),
+    E('Trabajé con la Community Manager en la planificación semanal y mensual: objetivos, lluvia de ideas y propuestas de contenido para Instagram.', 'Worked with the Community Manager on weekly and monthly planning: goals, brainstorming and content ideas for Instagram.'),
+    E('Edité posts y algunos vídeos (reels y carruseles) que la Community Manager revisaba y publicaba; salgo como imagen de la marca en varios de ellos.', 'Edited posts and some videos (reels and carousels) for the Community Manager to review and publish; I appear as the face of the brand in several of them.'),
+    E('Apoyé en un evento de comunidad (prueba de e-bikes, karaoke, juegos y comida), una feria de sostenibilidad y acciones de reparto de flyers.', 'Supported a community event (e-bike test rides, karaoke, games and food), a sustainability fair and flyering activities.')]),
   ('2024 – 2025', E('Ejecutiva de Ventas y Atención al Cliente', 'Sales & Customer Service Executive'), E('Meliá Valencia', 'Meliá Valencia'), [
     E('Gestioné cartera de clientes y oportunidades comerciales con CRM (MARS), PMS (Opera Cloud) y CMS (Magnolia).', 'Managed a client portfolio and sales opportunities using CRM (MARS), PMS (Opera Cloud) and CMS (Magnolia).'),
     E('Preparé cotizaciones e hice el seguimiento de cobros en todo el ciclo de venta.', 'Prepared quotes and tracked payments across the full sales cycle.'),
@@ -35,10 +33,6 @@ D = {
    E('Mapa de empatía, análisis de tendencia de búsqueda y benchmark de valor de cliente (ticket medio, retención, referidos, frecuencia).', 'Empathy map, search trend analysis and customer value benchmark (average ticket, retention, referrals, frequency).')),
   (E('Viajes Tribu · Trabajo de Fin de Grado', 'Viajes Tribu · Final degree project'),
    E('Agencia de viajes digital para nómadas digitales: encuesta a 200 usuarios, buyer personas, propuesta de valor y plan de marketing (SEO, contenido, redes, paid media).', 'Digital travel agency for digital nomads: survey of 200 users, buyer personas, value proposition and marketing plan (SEO, content, social, paid media).')),
-  (E('Email marketing · Proyecto de máster', 'Email marketing · Master\'s project'),
-   E('Diseño y maquetación de una newsletter temática en Acumbamail.', 'Designed and built a themed newsletter in Acumbamail.')),
-  (E('ATLAS Conference, Valencia · 2024', 'ATLAS Conference, Valencia · 2024'),
-   E('Co-creación del documento de seguridad, apoyo en coordinación, fotografía y diseño del álbum de recuerdo.', 'Co-authored the safety document, supported coordination, photographed the event and designed the memory album.')),
  ],
  'edu_h': E('Formación', 'Education'),
  'edu': [
@@ -51,7 +45,7 @@ D = {
             'Google Ads Search Certification (Google Skillshop, 2026) · Google Analytics 4 Certification (Google Skillshop, 2026)'),
  'skills_h': E('Habilidades y herramientas', 'Skills and tools'),
  'skills': [
-  (E('Marketing digital', 'Digital marketing'), E('Marketing de contenidos, copywriting, gestión de redes sociales, SEO, SEM, Google Ads, Meta Ads, email marketing (Acumbamail)', 'Content marketing, copywriting, social media management, SEO, SEM, Google Ads, Meta Ads, email marketing (Acumbamail)')),
+  (E('Marketing digital', 'Digital marketing'), E('Marketing de contenidos, copywriting, gestión de redes sociales, SEO, SEM, Google Ads, Meta Ads, email marketing (Brevo, Acumbamail)', 'Content marketing, copywriting, social media management, SEO, SEM, Google Ads, Meta Ads, email marketing (Brevo, Acumbamail)')),
   (E('Datos y CRM', 'Data & CRM'), E('Google Analytics 4, analítica web, investigación de mercado, buyer persona, benchmarking, CRM (MARS), PMS (Opera Cloud), CMS (Magnolia)', 'Google Analytics 4, web analytics, market research, buyer personas, benchmarking, CRM (MARS), PMS (Opera Cloud), CMS (Magnolia)')),
   (E('Contenido', 'Content'), E('Canva, CapCut, Artlist, edición de vídeo, reels, diseño gráfico, fotografía, herramientas de IA', 'Canva, CapCut, Artlist, video editing, reels, graphic design, photography, AI tools')),
   (E('Idiomas', 'Languages'), E('Español (nativo), inglés (C1), francés (B2)', 'Spanish (native), English (C1), French (B2)')),
