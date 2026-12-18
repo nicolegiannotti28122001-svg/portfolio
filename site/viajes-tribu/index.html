@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viajes Tribu · Estrategia de contenido para Instagram · Nicole Giannotti</title>
+<meta name="description" content="Estrategia de contenido para Instagram de Viajes Tribu, agencia para nómadas digitales en Valencia: pilares, embudo, semana tipo y KPIs. Trabajo de Nicole Giannotti.">
+<link rel="canonical" href="https://nicolegiannotti.pages.dev/viajes-tribu/">
+<meta property="og:image" content="https://nicolegiannotti.pages.dev/og-image.jpg">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f2ebdd,#161d14);--ink:light-dark(#1e271b,#f2ebdd);--soft:light-dark(#566050,#c2bba9);
+ --card:light-dark(#fbf7ef,#212b1e);--line:light-dark(#ddd4c1,#36432f);
+ --green:#2c3a28;--deep:#1f2a1c;--cream:#f2ebdd;--orange:#d97f35;
+ --c1:#d97f35;--c2:#2c3a28;--c3:#7d9470;--c4:#b8a582}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:800}
+p{margin:0}
+.top{background:#34432b;color:var(--cream);padding:clamp(22px,3vw,34px) max(4vw,16px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 30px}
+.logo{display:block;width:150px;height:auto;margin-left:-14px}
+.logo i,.scr{font:600 1.25em Caveat,cursive;color:var(--orange);font-style:normal}
+.top h1{font-size:clamp(28px,4vw,46px);margin-top:10px;max-width:20ch}
+.top p{color:#c9c2b1;max-width:44ch}
+.back{display:inline-block;color:var(--cream);font-size:14px;text-decoration:none;border-bottom:1px solid #c9c2b1;margin-bottom:14px}
+main{max-width:1240px;margin:0 auto;padding:clamp(22px,3vw,40px) max(4vw,16px) 50px;display:grid;grid-template-columns:400px minmax(0,1fr);gap:clamp(24px,3.5vw,48px);align-items:start}
+@media(max-width:900px){main{grid-template-columns:1fr;justify-items:center}.board{width:100%}}
+.left{position:sticky;top:16px;width:100%;max-width:400px}
+@media(max-width:900px){.left{position:static}}
+
+/* phone */
+.phone{background:#0e0f0d;border-radius:46px;padding:11px;box-shadow:0 28px 60px #0004}
+.scr2{background:#fff;color:#111;border-radius:36px;overflow:hidden;height:min(600px,calc(100vh - 300px));min-height:480px;overflow-y:auto;scrollbar-width:none}
+.scr2::-webkit-scrollbar{display:none}
+.notch{height:30px;display:flex;justify-content:center;align-items:center}
+.notch i{width:96px;height:24px;background:#0e0f0d;border-radius:20px}
+.ig{padding:2px 14px 10px}
+.ig .hd{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:16px;padding:6px 0 10px}
+.ig .hd small{font-weight:400;font-size:20px;letter-spacing:2px}
+.pr{display:flex;align-items:center;gap:18px}
+.av{width:78px;height:78px;border-radius:50%;flex:none;padding:3px;background:conic-gradient(var(--orange),#e9b27c,var(--orange))}
+.av img{width:100%;height:100%;border-radius:50%;border:3px solid #fff;object-fit:cover}
+.st{display:flex;gap:10px;font-size:12px;line-height:1.25;text-align:center}
+.st b{display:block;font-size:16px}
+.bio{font-size:13.5px;line-height:1.4;margin-top:10px}
+.bio b{display:block}
+.bio .cat{color:#777}
+.bio .lnk{color:#00376b;font-weight:600}
+.btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:12px}
+.btns span{background:#efefef;border-radius:8px;text-align:center;font-weight:600;font-size:13px;padding:7px 0}
+.btns span:first-child{background:#0095f6;color:#fff}
+.hl{display:flex;gap:12px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none}
+.hl div{flex:none;width:60px;text-align:center;font-size:11.5px}
+.hl i{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;border:1px solid #ccc;padding:3px;margin-bottom:4px;font-style:normal}
+.hl i b{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--green);color:var(--cream);font:600 17px Caveat,cursive}
+.hl div:first-child i b{background:var(--orange);color:#fff}
+.tabs{display:flex;border-top:1px solid #dbdbdb;justify-content:space-around;padding:9px 0;color:#999;font-size:12px}
+.tabs span:first-child{color:#111;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.grid button{all:unset;cursor:pointer;aspect-ratio:4/5;position:relative;overflow:hidden;background:#ddd}
+.grid button:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
+.grid button.on::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 3px var(--orange)}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid .dot{position:absolute;top:5px;right:5px;width:10px;height:10px;border-radius:50%;border:1.5px solid #fff}
+/* drawn tiles */
+.t{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;padding:10px;font:900 15px/1 Archivo,sans-serif;text-align:left;gap:4px}
+.t em{font:600 15px/1 Caveat,cursive;font-style:normal;color:var(--orange)}
+.t small{font:500 8px Archivo,sans-serif;margin-top:auto;opacity:.75}
+.tg{background:var(--green);color:var(--cream)}
+.td{background:#1c1c18;color:var(--cream)}
+.tc{background:var(--cream);color:var(--green)}
+.to{background:var(--orange);color:#1e1408}.to em{color:var(--cream)}
+.t .big{font-size:21px}
+
+/* detail */
+.det{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:16px}
+.det .pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700}
+.det .pill i{width:10px;height:10px;border-radius:50%}
+.det .row{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 10px;font-size:13.5px;color:var(--soft)}
+.det .row b{color:var(--ink)}
+.det blockquote{margin:0;padding:10px 12px;border-left:3px solid var(--orange);background:light-dark(#f2ebdd,#1a2317);font-size:14px;white-space:pre-line}
+.hint{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+
+/* board */
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,22px)}
+.c.w{grid-column:1/-1}
+.c h2{font-size:21px;margin-bottom:12px}
+.c p{color:var(--soft);font-size:15px}
+@media(max-width:620px){.board{grid-template-columns:1fr}}
+.hero-c{background:var(--green);color:var(--cream);border-color:var(--green);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;align-items:center}
+.hero-c strong{font-size:clamp(54px,7vw,84px);font-weight:900;line-height:.9;color:var(--orange)}
+.hero-c h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 6px}
+.hero-c p{color:#d3ccbb}
+@media(max-width:520px){.hero-c{grid-template-columns:1fr}}
+.mix{display:flex;height:46px;border-radius:8px;overflow:hidden;margin:4px 0 14px}
+.mix div{display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px}
+.leg{display:grid;gap:10px}
+.leg div{display:grid;grid-template-columns:14px minmax(0,1fr);gap:4px 10px;font-size:14px}
+.leg i{width:14px;height:14px;border-radius:4px;margin-top:3px}
+.leg b{font-size:15px}
+.leg span{grid-column:2;color:var(--soft)}
+.fun{display:grid;gap:6px}
+.fun div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
+.fun b{background:var(--green);color:var(--cream);border-radius:6px;padding:7px 8px;font-size:13.5px;text-align:center}
+:root[data-theme=dark] .fun b{background:#3c5035}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fun b{background:#3c5035}}
+.fun div:nth-child(4) b{background:var(--orange);color:#1e1408}
+.fun span{font-size:14px;color:var(--soft)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.week div{border-radius:8px;padding:8px 6px;min-height:92px;background:light-dark(#efe7d6,#1a2317);font-size:12.5px;line-height:1.25}
+.week b{display:block;font-size:13px;margin-bottom:6px}
+.week .p{color:#fff;font-weight:700;border-radius:5px;padding:4px 5px;display:block;margin-bottom:4px}
+.week .s{color:var(--soft)}
+@media(max-width:620px){.week{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi div{border-top:2px solid var(--orange);padding-top:8px;font-size:14px;color:var(--soft)}
+.kpi b{display:block;color:var(--ink);font-size:15px}
+ul.zz{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:14.5px}
+ul.zz li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px}
+ul.zz s{color:var(--soft)}
+ul.zz li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);margin-top:7px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div>
+    <a class="back" href="../#proyectos">← Portafolio de Nicole Giannotti</a>
+    <img class="logo" src="assets/logo.png" alt="Logo de Viajes Tribu">
+    <h1>Del feed a la tribu: estrategia de contenido</h1>
+  </div>
+  <p>Simulación del Instagram de una agencia para nómadas digitales en Valencia. Toca cualquier publicación para ver por qué existe. Las piezas son las de Canva.</p>
+</header>
+
+<main>
+  <div class="left">
+    <div class="phone"><div class="scr2">
+      <div class="notch"><i></i></div>
+      <div class="ig">
+        <div class="hd">viajestribu.vlc <small>···</small></div>
+        <div class="pr">
+          <div class="av"><img src="assets/avatar.png" alt="Logo de Viajes Tribu"></div>
+          <div class="st"><div><b>9</b>publicaciones</div><div><b>6</b>destacados</div><div><b>1</b>evento al mes</div></div>
+        </div>
+        <div class="bio">
+          <b>Viajes Tribu · Remote life in Valencia</b>
+          <span class="cat">Agencia de viajes</span><br>
+          Visa, home and coworking sorted.<br>
+          Friends from week one.<br>
+          Comment TRIBU for our free landing guide<br>
+          <span class="lnk">viajestribu.es/welcome</span>
+        </div>
+        <div class="btns"><span>Seguir</span><span>Mensaje</span><span>Contactar</span></div>
+        <div class="hl" id="hl"></div>
+        <div class="tabs"><span>Publicaciones</span><span>Reels</span><span>Etiquetadas</span></div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div></div>
+    <div class="det" id="det" aria-live="polite"></div>
+    <p class="hint">Flechas del teclado o toque para recorrer las piezas. Todas las piezas están hechas en Canva.</p>
+  </div>
+
+  <div class="board">
+    <section class="c w hero-c">
+      <strong>51%</strong>
+      <div>
+        <h2>El contenido no vende viajes: vende tu primera semana con amigos</h2>
+        <p>De quienes ya trabajan en remoto, el 51% pide acceso a una comunidad y uno de cada tres teme la soledad (encuesta propia, n = 49 de 200). Objetivo: que Viajes Tribu sea el primer amigo que tienes en Valencia y llevar a la gente del feed a un evento de bienvenida.</p>
+      </div>
+    </section>
+
+    <section class="c w">
+      <h2>Cuatro pilares, en esta proporción</h2>
+      <div class="mix" id="mix"></div>
+      <div class="leg" id="leg" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"></div>
+    </section>
+
+    <section class="c">
+      <h2>De desconocido a miembro</h2>
+      <div class="fun">
+        <div><b>Descubrir</b><span>Reels y collabs con cafés y coworkings</span></div>
+        <div><b>Guardar</b><span>Carruseles útiles: visado, barrios, costes</span></div>
+        <div><b>Hablar</b><span>Palabra clave por DM: TRIBU, VISA</span></div>
+        <div><b>Conocerse</b><span>Welcome drinks, el primer jueves de cada mes</span></div>
+        <div><b>Contratar</b><span>Llamada de 15 minutos y paquete a medida</span></div>
+        <div><b>Contarlo</b><span>Los miembros publican y nos etiquetan</span></div>
+      </div>
+    </section>
+
+    <section class="c">
+      <h2>Qué medimos</h2>
+      <div class="kpi">
+        <div><b>Guardados y compartidos</b>por publicación, no likes</div>
+        <div><b>DMs con palabra clave</b>leads que piden la guía</div>
+        <div><b>Inscritos al evento</b>y cuántos asisten</div>
+        <div><b>Asistentes que contratan</b>la métrica que paga todo</div>
+      </div>
+      <p class="note">Revisión mensual: el pilar con más guardados gana un hueco extra la semana siguiente.</p>
+    </section>
+
+    <section class="c w">
+      <h2>Una semana tipo</h2>
+      <div class="week" id="week"></div>
+    </section>
+  </div>
+</main>
+
+<script>
+{
+const P={com:{n:"Comunidad",c:"#d97f35",pct:35,d:"Eventos, recaps e historias de miembros. Es la prueba de que la tribu existe."},
+viv:{n:"Vivir como local",c:"#2c3a28",pct:25,d:"Barrios, cafés para trabajar, planes. Contenido guardable que trae alcance."},
+res:{n:"Resolver lo difícil",c:"#7d9470",pct:25,d:"Visado, costes, papeleo. Genera confianza y leads por DM."},
+cul:{n:"Cultura y temporada",c:"#b8a582",pct:15,d:"Fallas, San Juan. Picos de alcance en fechas clave."}};
+
+const posts=[
+ {k:"com",img:"p7",f:"Reel",o:"Llevar gente al evento",cap:"Just landed in Valencia? Every first Thursday we meet the remote workers who arrived this month.\nNo networking speeches, just drinks and good people.\n\nComment TRIBU and we'll send you the spot."},
+ {k:"viv",img:"p6",f:"Carrusel",o:"Guardados",cap:"Wifi, plugs and coffee that's actually good: 5 cafés in Valencia where you can work all morning.\n\nSave this for Monday and tell us your favourite."},
+ {k:"res",img:"p8",f:"Carrusel",o:"Leads por DM",cap:"The Spanish digital nomad visa, step by step: requirements, documents, timing and the mistakes that slow it down.\n\nDM us VISA and we'll send you our checklist."},
+ {k:"com",img:"p3",f:"Reel",o:"Prueba social",cap:"This was San Juan with the tribe. Bonfire, beach and people who were strangers three weeks before.\n\nYour first summer in Valencia doesn't have to be alone. Link in bio."},
+ {k:"viv",img:"p1",f:"Carrusel",o:"Alcance y guardados",cap:"Ruzafa, Benimaclet or El Cabanyal? Where to live in Valencia depending on how you work.\n\nSave it before you start looking for a flat."},
+ {k:"com",img:"p9",f:"Carrusel o Reel",o:"Confianza",cap:"Series format: one member shares why they chose Valencia, how their first weeks went and their favourite corner.\n(Always a real member, with their permission.)\n\nWant to be next? Link in bio."},
+ {k:"viv",img:"p2",f:"Reel en collab",o:"Compartidos",cap:"The best picnic spots in Valencia for a slow Sunday after a busy week.\n\nTag the person you'd bring."},
+ {k:"cul",img:"p4",f:"Carrusel estacional",o:"Alcance en temporada",cap:"Everything you must know before your first Fallas: dates, where to go, what to avoid and how to survive the noise.\n\nPublicar a mediados de febrero. Save it and share it with your flatmates."},
+ {k:"res",img:"p10",f:"Carrusel",o:"Autoridad",cap:"Rent, coworking, transport and going out: what a month in Valencia really costs as a remote worker.\n\nComment TRIBU and we'll send you the full landing guide."}
+];
+
+const grid=document.getElementById('grid'),det=document.getElementById('det');
+grid.innerHTML=posts.map((p,i)=>`<button type="button" data-i="${i}" aria-label="Publicación ${i+1}: ${P[p.k].n}">${p.img?`<img src="assets/${p.img}.jpg" alt="">`:p.tile}<span class="dot" style="background:${P[p.k].c}"></span></button>`).join('');
+let cur=0;
+const show=i=>{cur=(i+posts.length)%posts.length;const p=posts[cur],q=P[p.k];
+ grid.querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j==cur));
+ det.innerHTML=`<span class="pill"><i style="background:${q.c}"></i>${q.n}</span><div class="row"><span>Formato: <b>${p.f}</b></span><span>Objetivo: <b>${p.o}</b></span></div><blockquote>${p.cap}</blockquote>`;};
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+addEventListener('keydown',e=>{if(e.key=='ArrowRight'){show(cur+1)}if(e.key=='ArrowLeft'){show(cur-1)}});
+show(0);
+
+document.getElementById('hl').innerHTML=["Empieza aquí","Visado","Coliving","Coworking","Eventos","La tribu"].map(h=>`<div><i><b>${h[0]}</b></i>${h}</div>`).join('');
+
+const ks=Object.keys(P);
+document.getElementById('mix').innerHTML=ks.map(k=>`<div style="width:${P[k].pct}%;background:${P[k].c}">${P[k].pct}%</div>`).join('');
+document.getElementById('leg').innerHTML=ks.map(k=>`<div><i style="background:${P[k].c}"></i><b>${P[k].n}</b><span>${P[k].d}</span></div>`).join('');
+
+const W=[["Lun","res","Carrusel","Stories: encuesta"],["Mar",null,"","Stories: plan de hoy"],["Mié","viv","Reel","Stories: preguntas"],["Jue",null,"","Stories: detrás de cámaras"],["Vie","com","Recap o miembro","Stories: plan del finde"],["Sáb",null,"","Repost de miembros"],["Dom",null,"","Descanso"]];
+document.getElementById('week').innerHTML=W.map(([d,k,f,s])=>`<div><b>${d}</b>${k?`<span class="p" style="background:${P[k].c}">${f}</span>`:''}<span class="s">${s}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
