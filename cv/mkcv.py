@@ -45,9 +45,9 @@ D = {
             'Google Ads Search Certification (Google Skillshop, 2026) · Google Analytics 4 Certification (Google Skillshop, 2026)'),
  'skills_h': E('Habilidades y herramientas', 'Skills and tools'),
  'skills': [
-  (E('Marketing digital', 'Digital marketing'), E('Marketing de contenidos, copywriting, gestión de redes sociales, SEO, SEM, Google Ads, Meta Ads, email marketing (Brevo, Acumbamail)', 'Content marketing, copywriting, social media management, SEO, SEM, Google Ads, Meta Ads, email marketing (Brevo, Acumbamail)')),
-  (E('Datos y CRM', 'Data & CRM'), E('Google Analytics 4, analítica web, investigación de mercado, buyer persona, benchmarking, CRM (MARS), PMS (Opera Cloud), CMS (Magnolia)', 'Google Analytics 4, web analytics, market research, buyer personas, benchmarking, CRM (MARS), PMS (Opera Cloud), CMS (Magnolia)')),
-  (E('Contenido', 'Content'), E('Canva, CapCut, Artlist, edición de vídeo, reels, diseño gráfico, fotografía, herramientas de IA', 'Canva, CapCut, Artlist, video editing, reels, graphic design, photography, AI tools')),
+  (E('Marketing digital', 'Digital marketing'), E('Marketing de contenidos, copywriting, gestión de redes sociales (Metricool), SEO (Search Console, Google Trends), SEM, Google Ads, Meta Ads, email marketing (Brevo, Acumbamail)', 'Content marketing, copywriting, social media management (Metricool), SEO (Search Console, Google Trends), SEM, Google Ads, Meta Ads, email marketing (Brevo, Acumbamail)')),
+  (E('Datos, CRM y web', 'Data, CRM & web'), E('Google Analytics 4, Excel, Google Sheets, investigación de mercado, buyer persona, CRM (MARS), PMS (Opera Cloud), CMS (Magnolia), WordPress con Elementor', 'Google Analytics 4, Excel, Google Sheets, market research, buyer personas, CRM (MARS), PMS (Opera Cloud), CMS (Magnolia), WordPress with Elementor')),
+  (E('Contenido e IA', 'Content & AI'), E('Canva (y Canva IA), CapCut, Artlist, reels, fotografía, IA generativa (Claude, Gemini), Trello', 'Canva (and Canva AI), CapCut, Artlist, reels, photography, generative AI (Claude, Gemini), Trello')),
   (E('Idiomas', 'Languages'), E('Español (nativo), inglés (C1), francés (B2)', 'Spanish (native), English (C1), French (B2)')),
  ],
  'vol_h': E('Voluntariado y más', 'Volunteering & more'),
