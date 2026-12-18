@@ -103,6 +103,11 @@ dialog::backdrop{background:rgba(43,29,22,.72)}
 .dpics figure:nth-child(odd){transform:rotate(-1.2deg)}
 .dpics figure:nth-child(even){transform:rotate(1deg)}
 .dpics img{width:100%;max-height:62vh;object-fit:contain}
+.dpics.g2{grid-template-columns:1fr 1fr;gap:26px 20px}
+.dpics.g2 img{aspect-ratio:4/5;object-fit:cover;max-height:none;display:block;transition:opacity .2s}
+.dpics.g2 a:hover img{opacity:.85}
+.dpics figcaption{font-family:Caveat,cursive;font-size:19px;line-height:1.1;color:var(--choc);padding:8px 2px 0}
+@media(max-width:600px){.dpics.g2{gap:18px 12px;padding:26px 14px}.dpics figcaption{font-size:16px}}
 .dtext{padding:clamp(24px,3vw,44px);position:relative}
 .kind{color:var(--soft);font-size:14px}
 .dtext h3{font-size:clamp(40px,4.4vw,58px);margin:8px 0 14px;padding-right:48px}
@@ -285,8 +290,8 @@ const P=[
    {h:['Resultados','Results'],items:[['Web publicada con actualización automática desde GitHub.','Website live with automatic updates from GitHub.'],['Primera semana del sistema de la newsletter: 38 noticias de 7 regiones, 12 datos confirmados en fuentes oficiales y un borrador con controles de cifras y de originalidad sin incidencias.','First week of the newsletter system: 38 news stories from 7 regions, 12 data points confirmed in official sources and a draft that passed figure and originality checks with no issues.'],['Coste: 0 €.','Cost: €0.']]}
   ],
   pts:[]},
- {t:'Clover',cat:['Asistente de Marketing, 2026','Marketing Assistant, 2026'],d:'Social media · Content · Events',cover:'clover.jpg',imgs:['clover.jpg'],url:'https://www.instagram.com/rideclover/',urlL:['Ver @rideclover','See @rideclover'],
-  why:['Como asistente de marketing, apoyé a la Content Manager de Clover, un servicio de suscripción de bicis eléctricas en Valencia. Aparezco en algunas de sus fotos y vídeos.','As marketing assistant, I supported the Content Manager at Clover, an e-bike subscription service in Valencia. I appear in some of their photos and videos.'],
+ {t:'Clover',cat:['Asistente de Marketing, 2026','Marketing Assistant, 2026'],d:'Social media · Content · Events',cover:'clover-cosas.jpg',imgs:[],posts:[['clover-cosas.jpg','DYDC32RDIOg','Carrusel · cosas que cambian con una e-bike','Carousel · what changes with an e-bike'],['clover-coche.jpg','DZhVjQPltEi','Carrusel · #valenciaenbici','Carousel · #valenciaenbici'],['clover-playa.jpg','DXTxbESjMwN','Reel · elige tu e-bike','Reel · choose your e-bike'],['clover-confia.jpg','DYcntkbM-fr','Reel · tendencia «no puedes confiar en nadie»','Reel · “you can’t trust anyone” trend'],['clover-jefe.jpg','DXPCX58DMeQ','Reel · un mensaje del jefe','Reel · a message from the boss'],['clover-pascua.jpg','DWqxbdZDLXZ','Reel · campaña de Pascua','Reel · Easter campaign'],['clover-evento.jpg','DY7bx0es35F','Reel · evento en tienda','Reel · in-store event'],['clover-parque.jpg','DWzTZFyDI-D','Reel · paseo por el parque','Reel · a ride in the park'],['clover-foto.jpg','DYkpZYdMsuv','Reel · tendencia «ver una vez»','Reel · “view once” trend'],['clover-asmr.jpg','DZp8XVbCpdS','Reel · ASMR en el almacén','Reel · warehouse ASMR']],url:'https://www.instagram.com/rideclover/',urlL:['Ver @rideclover','See @rideclover'],
+  why:['Como asistente de marketing, apoyé a la Content Manager de Clover, un servicio de suscripción de bicis eléctricas en Valencia. Aparezco en algunas de sus fotos y vídeos. Estas son algunas de las publicaciones en las que participé.','As marketing assistant, I supported the Content Manager at Clover, an e-bike subscription service in Valencia. I appear in some of their photos and videos. Here are some of the posts I worked on.'],
   pts:[['Apoyo en la planificación y ejecución de campañas de marketing y crecimiento','Supported planning and running marketing and growth campaigns'],['Apoyo en la creación de contenido para redes sociales y marca','Supported content creation for social media and brand'],['Apoyo en la coordinación de eventos, activaciones y experiencias de marca','Supported coordination of events, activations and brand experiences'],['Apoyo en colaboraciones con partners y comunidades','Supported collaborations with partners and communities']]},
  {t:'Raíz',cat:['Trabajo de Fin de Máster, 2026','Master\'s thesis, 2026'],d:'Branding · Digital plan · SEO · Ads',cover:'raiz-3.jpg',imgs:['raiz-1.jpg','raiz-2.jpg','raiz-3.jpg','raiz-web.jpg'],url:'https://raizbodaspersonalizas.eu/',urlL:['Ver la web de Raíz','See the Raíz website'],
   why:['Marca de bodas personalizadas premium en Valencia, creada en equipo de cuatro para el Máster en Marketing Digital y Data Science. Lema: «El amor que dura tiene raíces».','A premium personalised wedding brand in Valencia, created by a team of four for the Master\'s in Digital Marketing and Data Science. Tagline: "Love that lasts has roots".'],
@@ -317,7 +322,8 @@ idx.addEventListener('mouseleave',()=>peek.classList.remove('on'));
 
 const dlg=$('dlg');let cur=0;
 const show=i=>{cur=(i+P.length)%P.length;const p=P[cur];
- $('dp').innerHTML=p.imgs.map(s=>`<figure><span class="tape"></span><img src="img/${s}" alt="${p.t}"></figure>`).join('');
+ $('dp').className='dpics'+(p.posts?' g2':'');
+ $('dp').innerHTML=p.posts?p.posts.map(q=>`<figure><a href="https://www.instagram.com/p/${q[1]}/" target="_blank" rel="noopener"><img src="img/${q[0]}" alt="${q[2]}" loading="lazy"></a><figcaption>${T(q[2],q[3])}</figcaption></figure>`).join(''):p.imgs.map(s=>`<figure><span class="tape"></span><img src="img/${s}" alt="${p.t}"></figure>`).join('');
  $('dx').innerHTML=`<button class="x" id="cx" aria-label="Cerrar">×</button><p class="kind">${T(p.cat[0],p.cat[1])}</p><h3 id="dt">${p.t}</h3><p class="tagl">${p.d}</p>${p.why?`<p class="why">${T(p.why[0],p.why[1])}</p>`:''}
  ${p.secs?p.secs.map(c=>`<h4 class="sh">${T(c.h[0],c.h[1])}</h4>${c.p?`<p class="sp">${T(c.p[0],c.p[1])}</p>`:''}${c.items?`<ul>${c.items.map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ul>`:''}`).join(''):`<ul>${p.pts.map(x=>`<li>${T(x[0],x[1])}</li>`).join('')}</ul>`}
  ${p.url?`<a class="btn solid" href="${p.url}" target="_blank" rel="noopener">${p.urlL?T(p.urlL[0],p.urlL[1]):T('Visitar la web','Visit the site')} ↗</a>`:''}
