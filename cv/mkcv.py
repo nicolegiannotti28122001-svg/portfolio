@@ -3,11 +3,11 @@ out = sys.argv[1]
 E = lambda es, en: {'es': es, 'en': en}
 D = {
  'title': E('Content & Digital Marketing · Social Media · CRM', 'Content & Digital Marketing · Social Media · CRM'),
- 'contact': E('Valencia, España · +34 637 595 849 · n.i.c.o.l.e.g@outlook.es · linkedin.com/in/nicole-giannotti',
-              'Valencia, Spain · +34 637 595 849 · n.i.c.o.l.e.g@outlook.es · linkedin.com/in/nicole-giannotti'),
+ 'contact': E('Valencia, España · +34 637 595 849 · n.i.c.o.l.e.g@outlook.es · linkedin.com/in/nicole-giannotti · <a style="color:inherit;text-decoration:none" href="https://nicolegiannotti.pages.dev"><b>nicolegiannotti.pages.dev</b></a>',
+              'Valencia, Spain · +34 637 595 849 · n.i.c.o.l.e.g@outlook.es · linkedin.com/in/nicole-giannotti · <a style="color:inherit;text-decoration:none" href="https://nicolegiannotti.pages.dev"><b>nicolegiannotti.pages.dev</b></a>'),
  'profile_h': E('Perfil', 'Profile'),
- 'profile': E('Especialista junior en marketing de contenidos y marketing digital, con base en turismo y hospitality y formación en Data Science. Experiencia en creación de contenido para redes sociales, email marketing y CRM en Perú, EE. UU. y España. Certificada en Google Ads y Google Analytics 4. Me interesa el marketing de contenidos para marcas de turismo, viajes y estilo de vida. <b>Busco un puesto junior de Content, Social Media / Community Manager o CRM · Valencia, híbrido o remoto.</b>',
-              'Junior content and digital marketing specialist with a background in tourism and hospitality and training in Data Science. Experience creating social media content, email marketing and CRM in Peru, the US and Spain. Google Ads and Google Analytics 4 certified. Focused on content marketing for travel, tourism and lifestyle brands. <b>Looking for a junior role in Content, Social Media / Community Management or CRM · Valencia, hybrid or remote.</b>'),
+ 'profile': E('Perfil junior en marketing de contenidos y marketing digital, con base en turismo y hospitality y formación en Data Science. Experiencia en contenido para Instagram y eventos de comunidad (Clover) y en ventas con CRM en hotelería (Meliá). Certificada en Google Ads y Google Analytics 4. Me interesa el marketing de contenidos para marcas de turismo, viajes y estilo de vida. <b>Busco un puesto junior de Content, Social Media / Community Manager o CRM · Valencia, híbrido o remoto.</b>',
+              'Junior content and digital marketing profile with a background in tourism and hospitality and training in Data Science. Experience in Instagram content and community events (Clover) and in CRM-based sales in hospitality (Meliá). Google Ads and Google Analytics 4 certified. Focused on content marketing for travel, tourism and lifestyle brands. <b>Looking for a junior role in Content, Social Media / Community Management or CRM · Valencia, hybrid or remote.</b>'),
  'exp_h': E('Experiencia', 'Experience'),
  'jobs': [
   ('2026', E('Asistente de Marketing (prácticas)', 'Marketing Assistant (internship)'), E('Clover (suscripción de bicis eléctricas), Valencia', 'Clover (e-bike subscription), Valencia'), [
@@ -25,7 +25,7 @@ D = {
  ],
  'proj_h': E('Proyectos', 'Projects'),
  'projs': [
-  (E('NomadLedger · Proyecto personal, en curso · Fundadora y product owner', 'NomadLedger · Personal project, ongoing · Founder and product owner'),
+  (E('NomadLedger · Proyecto personal, en curso · Fundadora y product owner · <a style="color:inherit;text-decoration:none" href="https://nomadledger.nicolegiannotti28122001.workers.dev/"><u>ver la web</u></a>', 'NomadLedger · Personal project, ongoing · Founder and product owner · <a style="color:inherit;text-decoration:none" href="https://nomadledger.nicolegiannotti28122001.workers.dev/"><u>see the website</u></a>'),
    E('Web de finanzas internacionales para trabajadores remotos, sin registro: calculadora multimoneda, panel de ingresos y gastos y orientación fiscal con fuentes oficiales, creada con la IA como copiloto técnico. Newsletter dominical sobre economía mundial; primera semana: 38 noticias de 7 regiones y 12 datos verificados. Coste: 0 €.', 'No-sign-up international finance website for remote workers: multi-currency calculator, income and expense dashboard and tax guidance with official sources, built with AI as a technical co-pilot. Sunday newsletter on the world economy; first week: 38 stories from 7 regions and 12 verified data points. Cost: €0.')),
   (E('Raíz · Trabajo de Fin de Máster (equipo de 4)', 'Raíz · Master\'s thesis (team of 4)'),
    E('Marca de bodas personalizadas premium en Valencia: identidad de marca, buyer persona, PESTEL/DAFO, web en WordPress (Elementor), SEO, Instagram, plan de Google Ads y Meta Ads con KPIs, email marketing y CRM.', 'Premium personalised wedding brand in Valencia: brand identity, buyer persona, PESTEL/SWOT, WordPress site (Elementor), SEO, Instagram, Google Ads and Meta Ads plan with KPIs, email marketing and CRM.')),
@@ -38,7 +38,7 @@ D = {
  'edu': [
   (E('Máster en Marketing Digital y Data Science', 'Master\'s in Digital Marketing and Data Science'), 'Universidad Europea de Valencia · 2025 – 2026'),
   (E('Grado en Gestión Turística y del Ocio (impartido en inglés)', 'BA in Tourism and Leisure Management (taught in English)'), 'Universidad Europea de Valencia · 2023 – 2025'),
-  (E('Administración en Turismo', 'Tourism Administration'), E('Universidad San Ignacio de Loyola (USIL), Perú · 2019 – 2023', 'Universidad San Ignacio de Loyola (USIL), Peru · 2019 – 2023')),
+  (E('Administración en Turismo', 'Tourism Administration'), E('Universidad San Ignacio de Loyola (USIL), Perú · 2019 – 2023 (traslado a la UEV)', 'Universidad San Ignacio de Loyola (USIL), Peru · 2019 – 2023 (transferred to UEV)')),
  ],
  'cert_h': E('Certificaciones', 'Certifications'),
  'certs': E('Certificación en Búsqueda de Google Ads (Google Skillshop, 2026) · Certificación de Google Analytics 4 (Google Skillshop, 2026)',
